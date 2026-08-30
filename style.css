@@ -1,0 +1,26 @@
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  margin: 2rem;
+  background: #f6f8fb;
+  color: #1f2937;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  color: #2563eb;
+}
+
+code {
+  background: #eef2ff;
+  padding: 0.1rem 0.25rem;
+  border-radius: 4px;
+}
